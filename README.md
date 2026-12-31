@@ -1,1 +1,1 @@
-# audit-sdk-rs
+# 🦀 audit-sdk-rs
